@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "iwb",
+  "version": "1.0.0",
+  "name": "Interactive Workbench",
+  "description": "Place and remove items directly on a crafting table surface.",
+  "authors": ["rayane"],
+  "entrypoints": {
+    "main": ["org.rayane.iwb.IwbMod"],
+    "client": ["org.rayane.iwb.client.IwbModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.20.1"
+  }
+}
